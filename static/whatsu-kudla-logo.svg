@@ -1,0 +1,101 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="roboBg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080e1a" />
+      <stop offset="100%" stop-color="#0e172a" />
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="24" y1="12" x2="40" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="10" y1="12" x2="24" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0f9ff" />
+      <stop offset="60%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="roboBorder" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="oceanDeep" x1="0" y1="28" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0c2340"/>
+    </linearGradient>
+    <linearGradient id="waveTurquoise" x1="0" y1="30" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="waveSeafoam" x1="0" y1="34" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <clipPath id="roboClip">
+      <rect x="2.5" y="2.5" width="43" height="43" rx="11" />
+    </clipPath>
+  </defs>
+
+  <!-- Robot Head Frame -->
+  <rect x="2.5" y="2.5" width="43" height="43" rx="11" fill="url(#roboBg)" stroke="url(#roboBorder)" stroke-width="2.2"/>
+
+  <!-- Antenna with Glowing Golden Pulse -->
+  <line x1="24" y1="2" x2="24" y2="7.5" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="2" r="2.2" fill="#f59e0b"/>
+
+  <!-- Cyber Ear Nodes -->
+  <rect x="1" y="15" width="2" height="7" rx="1" fill="#38bdf8"/>
+  <rect x="45" y="15" width="2" height="7" rx="1" fill="#f59e0b"/>
+
+  <!-- Circuit Trace Line in Sky -->
+  <path d="M7 11H41" stroke="#1e293b" stroke-width="1" stroke-dasharray="2 2"/>
+
+  <!-- ========================================== -->
+  <!-- TULUNADU FLAG SYMBOL 1: Crescent Moon (Chandra) Left Eye -->
+  <!-- ========================================== -->
+  <path d="M19 12C14.5 13 11 17 11 21.5C11 26.5 15 30.5 20 30.5C21.2 30.5 22.3 30.2 23.3 29.8C19 28.8 16 25 16 21C16 17.2 18.5 14 22 12.8C21 12.3 20 12 19 12Z" fill="url(#moonGrad)"/>
+
+  <!-- ========================================== -->
+  <!-- TULUNADU FLAG SYMBOL 2: Radiant Golden Sun (Surya) Right Eye Core -->
+  <!-- ========================================== -->
+  <circle cx="32" cy="20" r="4.6" fill="url(#sunGrad)"/>
+  <!-- Solar Cyber Rays -->
+  <line x1="32" y1="12" x2="32" y2="14.2" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="32" y1="25.8" x2="32" y2="28" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24.2" y1="20" x2="26.4" y2="20" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="37.6" y1="20" x2="39.8" y2="20" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26.5" y1="14.5" x2="28.1" y2="16.1" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="35.9" y1="23.9" x2="37.5" y2="25.5" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="35.9" y1="16.1" x2="37.5" y2="14.5" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="26.5" y1="23.9" x2="28.1" y2="25.5" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="33" cy="19.2" r="1.3" fill="#ffffff"/>
+
+  <!-- ======================================================== -->
+  <!-- BOLD COASTAL MANGALURU ROLLING ARABIAN SEA BEACH WAVES   -->
+  <!-- ======================================================== -->
+  <g clip-path="url(#roboClip)">
+    <!-- Layer 1: Deep Ocean Tide -->
+    <path d="M2 31 C 8 27, 16 33, 24 29 C 32 25, 40 31, 46 28 L 46 46 L 2 46 Z" fill="url(#oceanDeep)"/>
+    
+    <!-- Layer 2: Rolling Turquoise Ocean Wave -->
+    <path d="M2 34.5 C 9 30.5, 17 37.5, 25 32.5 C 33 27.5, 41 34.5, 46 31.5 L 46 46 L 2 46 Z" fill="url(#waveTurquoise)"/>
+
+    <!-- Layer 3: Glowing Seafoam Surf Wave -->
+    <path d="M2 38.5 C 10 35.5, 18 41.5, 26 37.5 C 34 33.5, 42 39.5, 46 36.5 L 46 46 L 2 46 Z" fill="url(#waveSeafoam)"/>
+
+    <!-- Wave Crest Foam Line 1 (White Ocean Foam Cap) -->
+    <path d="M2 31 C 8 27, 16 33, 24 29 C 32 25, 40 31, 46 28" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+    <!-- Wave Crest Foam Line 2 (Luminous Sea Spray Cap) -->
+    <path d="M2 34.5 C 9 30.5, 17 37.5, 25 32.5 C 33 27.5, 41 34.5, 46 31.5" stroke="#e0f2fe" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+
+    <!-- Sea Foam Spray Dots -->
+    <circle cx="23.5" cy="27.5" r="1.1" fill="#ffffff"/>
+    <circle cx="25.5" cy="28.5" r="0.8" fill="#a5f3fc"/>
+    <circle cx="39.5" cy="26.5" r="1" fill="#ffffff"/>
+    <circle cx="41.5" cy="27.5" r="0.7" fill="#67e8f9"/>
+    <circle cx="8" cy="26" r="0.9" fill="#ffffff"/>
+  </g>
+</svg>

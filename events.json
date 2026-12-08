@@ -1,0 +1,822 @@
+[
+  {
+    "id": "evt-01",
+    "title": "Pilikula Traditional Kambala (Slush Track Buffalo Race)",
+    "category": "Cultural",
+    "date": "2026-12-05",
+    "time": "8:30 AM onwards (Non-stop till midnight)",
+    "venue": "Pilikula Nisargadhama Grounds",
+    "area": "Vamanjoor",
+    "entry_fee": "Free",
+    "landmark": "Near Pilikula Biological Park & Heritage Village, Vamanjoor",
+    "description": "The premier folk sports extravaganza of coastal Karnataka. Witness legendary paired buffaloes sprinting down the 145-meter dual slush tracks (Manjotti) guided by fearless whip-wielding jockeys. Roaring crowds, folk music, and traditional coastal refreshments throughout the day and night under floodlights.",
+    "image_url": "/static/images/events/evt-01.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Pilikula+Nisargadhama+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 3, 3A, 3B from State Bank directly to Pilikula Gate (approx 25 mins).",
+      "auto_cab": "12 km from Mangaluru Central Railway Station via Vamanjoor (~\u20b9200-240).",
+      "nearest_transit": "Mangaluru Junction (MAJN) - 9 km | KSRTC Bejai - 10 km"
+    },
+    "image": "/static/images/events/evt-01.jpg"
+  },
+  {
+    "id": "evt-02",
+    "title": "Kateel Mela Yakshagana: Bappanadu Kshetra Mahatme",
+    "category": "Cultural",
+    "date": "2026-11-30",
+    "time": "9:30 PM - 5:30 AM (All-Night)",
+    "venue": "Town Hall (Kudmul Ranga Rao Pura Bhavana)",
+    "area": "Hampankatta",
+    "entry_fee": "Free",
+    "landmark": "Near Nehru Maidan & City Police Commissioner Office",
+    "description": "Iconic all-night open-air traditional Yakshagana performance (Bayalata) by the world-renowned Kateel Durgaparameshwari Prasadita Dashavatara Yakshagana Mela. Experience high-octane Chande drumming, intricate Kireeta headdresses, vibrant facial makeup, and thunderous extempore dialogue narrating the secular communal harmony of Bappanadu Kshetra.",
+    "image_url": "/static/images/events/evt-02.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Town+Hall+Mangaluru",
+    "how_to_reach": {
+      "bus": "All city buses converge at State Bank / Hampankatta; 2-min walk from Town Hall bus stop.",
+      "auto_cab": "1 km from Mangaluru Central Railway Station (minimum auto fare ~\u20b935).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 1 km | State Bank Bus Terminus - 400 m"
+    },
+    "image": "/static/images/events/evt-02.jpg"
+  },
+  {
+    "id": "evt-03",
+    "title": "Tulunadu Daiva Nema & Bootha Kola (Sacred All-Night Ritual)",
+    "category": "Cultural",
+    "date": "2026-11-30",
+    "time": "8:00 PM - 4:30 AM",
+    "venue": "Sri Kshetra Panjurli-Guliga Daivasthana",
+    "area": "Urwa / Kadri",
+    "entry_fee": "Free",
+    "landmark": "Near Urwa Market & Mariyamma Temple Lane",
+    "description": "Sacred, awe-inspiring spirit worship (Daivaradhane) honoring the twin protective deities Panjurli (Divine Boar) and Guliga (Fierce Guardian). Marvel at the oracle performer entering a divine trance with towering coconut-leaf Ani headgear, Tashe rhythms, sacred torch (Soote) dances, and public dispute resolutions. Devotees receive sacred prasada and community meals.",
+    "image_url": "/static/images/events/evt-03.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Urwa+Marigudi+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 1, 1A, 2 from State Bank to Urwa Market (approx 10 mins).",
+      "auto_cab": "4 km from Mangaluru Central Station (~\u20b970-85).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 4 km | KSRTC Bejai - 2.5 km"
+    },
+    "image": "/static/images/events/evt-03.jpg"
+  },
+  {
+    "id": "evt-04",
+    "title": "Kadri Sri Manjunatha Temple Laksha Deepotsava & Rathotsava",
+    "category": "Cultural",
+    "date": "2026-12-01",
+    "time": "5:30 PM - 10:30 PM",
+    "venue": "Kadri Sri Manjunatha Temple Premises",
+    "area": "Kadri",
+    "entry_fee": "Free",
+    "landmark": "Kadri Hills, Near Kadri Park & AIR Mangaluru",
+    "description": "The sacred 10th-century coastal temple illuminated with over 100,000 traditional oil lamps (Deepas) cascading down the ancient stone steps and temple pond. Grand silver chariot procession accompanied by traditional Nadaswaram, Panchavadhya, and Maha Mangalarathi honoring Lord Manjunatha.",
+    "image_url": "/static/images/events/evt-04.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Kadri+Manjunatha+Temple+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 3, 4, 4A, 4B from State Bank to Kadri Temple stop (approx 12 mins).",
+      "auto_cab": "4.5 km from Mangaluru Central Railway Station (~\u20b970-90).",
+      "nearest_transit": "KSRTC Bejai Bus Stand - 1.5 km | Mangaluru Central - 4.5 km"
+    },
+    "image": "/static/images/events/evt-04.jpg"
+  },
+  {
+    "id": "evt-05",
+    "title": "Kadri Ground Pili Parba (Tiger Dance Championship)",
+    "category": "Cultural",
+    "date": "2026-12-06",
+    "time": "3:00 PM - 10:30 PM",
+    "venue": "Kadri Ground",
+    "area": "Kadri",
+    "entry_fee": "Free",
+    "landmark": "Opposite Kadri Police Station & Near Kadri Tollgate",
+    "description": "Grand state-level championship of Tulunadu's iconic folk dance form: Hulivesha (Tiger Dance). Over 25 premier troupes battle it out with synchronized Thaase beats, gravity-defying backflips, sheep-lifting stunts, fire-breathing performances, and authentic hand-painted tiger stripes.",
+    "image_url": "/static/images/events/evt-05.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Kadri+Ground+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 4, 4C, 15 from State Bank to Kadri Ground / Tollgate (approx 12 mins).",
+      "auto_cab": "4 km from Mangaluru Central Railway Station (~\u20b965-80).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 4 km | KSRTC Bejai - 2 km"
+    },
+    "image": "/static/images/events/evt-05.jpg"
+  },
+  {
+    "id": "evt-06",
+    "title": "CEC HackWave 2026: 24hr State-Level Hackathon",
+    "category": "College Fest",
+    "date": "2026-12-04",
+    "time": "9:00 AM - 6:00 PM (24hr Continuous)",
+    "venue": "Canara Engineering College (CEC)",
+    "area": "Benjanapadavu",
+    "entry_fee": "Free",
+    "landmark": "Benjanapadavu, Bantwal Taluk, Near Polali Temple Road",
+    "description": "Flagship 24-hour inter-collegiate software hackathon and prototype build sprint organized by Canara Engineering College. Focus areas: Smart Coastal Agriculture, Automated Port Logistics, FinTech, and IoT Disasters. Free meals & midnight snacks, 1 Gbps networking, industry mentors, and cash prize pool of \u20b91,50,000.",
+    "image_url": "/static/images/events/evt-06.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Canara+Engineering+College+Benjanapadavu",
+    "how_to_reach": {
+      "bus": "College shuttles from State Bank & BC Road; Service Bus 22 from State Bank to Benjanapadavu.",
+      "auto_cab": "22 km from Mangaluru Central via Farangipete & Polali cross (~\u20b9350-400).",
+      "nearest_transit": "Bantwal Railway Station (BWT) - 8 km | Mangaluru Central - 22 km"
+    },
+    "image": "/static/images/events/evt-06.jpg"
+  },
+  {
+    "id": "evt-07",
+    "title": "Incident 2026: National Cultural & Tech Conclave",
+    "category": "College Fest",
+    "date": "2026-12-11",
+    "time": "10:00 AM - 11:00 PM",
+    "venue": "NITK Surathkal Campus",
+    "area": "Surathkal",
+    "entry_fee": "\u20b9499 (Pro-Show) / Free for NITK",
+    "landmark": "National Institute of Technology Karnataka, NH 66, Surathkal",
+    "description": "South India's premier seaside collegiate cultural festival spanning 4 days. Featuring rock band showdowns at the Open Air Theatre (OAT), beachside sand-sculpting competitions, national gaming leagues, fashion parades, and pro-night concerts overlooking the Arabian Sea.",
+    "image_url": "/static/images/events/evt-07.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=NITK+Surathkal",
+    "how_to_reach": {
+      "bus": "Express & City Bus 2, 2A, 2B from State Bank directly to NITK Surathkal gate (approx 35 mins).",
+      "auto_cab": "18 km north along NH 66 (~\u20b9300-350).",
+      "nearest_transit": "Surathkal Railway Station (SL) - 3 km | Mangaluru Central - 19 km"
+    },
+    "image": "/static/images/events/evt-07.jpg"
+  },
+  {
+    "id": "evt-08",
+    "title": "Aerophilia 2026: National Aerospace & Drone Conclave",
+    "category": "College Fest",
+    "date": "2026-12-05",
+    "time": "9:00 AM - 5:30 PM",
+    "venue": "Sahyadri College of Engineering & Management",
+    "area": "Adyar",
+    "entry_fee": "Free",
+    "landmark": "Adyar, Mangaluru-Bengaluru National Highway (NH 75)",
+    "description": "Two-day national aeronautical celebration featuring FPV high-speed drone racing leagues, RC aeromodelling airshows, hovercraft battles, water rocket launches, and guest lectures from ISRO scientists along the scenic Netravati riverbank.",
+    "image_url": "/static/images/events/evt-08.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Sahyadri+College+of+Engineering+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any express bus towards BC Road / Puttur from State Bank or Pumpwell; alight at Sahyadri College gate.",
+      "auto_cab": "9 km from Pumpwell Circle along NH 75 (~\u20b9150-180).",
+      "nearest_transit": "Mangaluru Junction (MAJN) - 7 km | KSRTC Bejai - 11 km"
+    },
+    "image": "/static/images/events/evt-08.jpg"
+  },
+  {
+    "id": "evt-09",
+    "title": "Composite 2026: IT Symposium & Algorithmic Coding Battle",
+    "category": "College Fest",
+    "date": "2026-12-02",
+    "time": "9:30 AM - 5:00 PM",
+    "venue": "St. Aloysius University IT Block",
+    "area": "Light House Hill",
+    "entry_fee": "Free",
+    "landmark": "Light House Hill Road, Opposite Aloyseum Museum",
+    "description": "Annual state-level computing battle and cyber fest. Includes Speed Debugging, Web Design, Full-Stack App Prototyping, IT Quiz, and Gaming Tournaments (Valorant & FIFA) across 4 air-conditioned computer labs.",
+    "image_url": "/static/images/events/evt-09.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=St+Aloysius+College+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any city bus to Jyothi Circle or Hampankatta; 3-min walk up Light House Hill.",
+      "auto_cab": "1.5 km from Mangaluru Central Station (~\u20b940).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 1.5 km | State Bank Bus Terminus - 1 km"
+    },
+    "image": "/static/images/events/evt-09.jpg"
+  },
+  {
+    "id": "evt-10",
+    "title": "Balmatta Acoustic Unplugged & Indie Rock Night",
+    "category": "Music",
+    "date": "2026-12-05",
+    "time": "8:00 PM - 11:30 PM",
+    "venue": "Spindrift Craft Brewery & Rooftop",
+    "area": "Balmatta",
+    "entry_fee": "\u20b9150",
+    "landmark": "Trade Centre, Balmatta Road, Near Collector's Gate",
+    "description": "Saturday acoustic unwind on Mangaluru's premier rooftop microbrewery. Enjoy fresh craft beers (Spindrift Ale, Belgian Witbier) paired with live indie rock, acoustic classics, and local coastal bar bites.",
+    "image_url": "/static/images/events/evt-10.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Spindrift+Brewery+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 15, 27 to Balmatta Collector's Gate.",
+      "auto_cab": "2.5 km from Mangaluru Central Railway Station (~\u20b950).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 2.5 km | KSRTC Bejai - 3 km"
+    },
+    "image": "/static/images/events/evt-10.jpg"
+  },
+  {
+    "id": "evt-11",
+    "title": "Bejai Retro Rock & Vinyl Classics Night",
+    "category": "Music",
+    "date": "2026-12-04",
+    "time": "7:30 PM - 11:00 PM",
+    "venue": "Froth On Top Cafe Pub",
+    "area": "Bejai",
+    "entry_fee": "\u20b9200",
+    "landmark": "Arya Samaj Road, Near Bejai Church & KSRTC Bus Stand",
+    "description": "Step back into the golden era of rock and blues at Mangaluru's favorite bohemian garden pub. Handcrafted food menu, chilled drinks, and classic hits from Dire Straits, Queen, Pink Floyd, and CCR playing in a cozy leafy patio.",
+    "image_url": "/static/images/events/evt-11.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Froth+On+Top+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 13, 13A from State Bank to Bejai Church (approx 12 mins).",
+      "auto_cab": "3.5 km from Mangaluru Central (~\u20b960).",
+      "nearest_transit": "KSRTC Bejai Bus Stand - 600 m | Mangaluru Central - 3.5 km"
+    },
+    "image": "/static/images/events/evt-11.jpg"
+  },
+  {
+    "id": "evt-12",
+    "title": "Kudla Laugh Riot: Stand-up Comedy Special",
+    "category": "Music",
+    "date": "2026-12-05",
+    "time": "6:30 PM - 8:30 PM",
+    "venue": "Balmatta YMCA Cultural Hall",
+    "area": "Balmatta",
+    "entry_fee": "\u20b9299",
+    "landmark": "Opposite Government College, Balmatta Road",
+    "description": "An evening of non-stop laughter featuring Mangaluru's funniest bilingual comics performing in Kannada, Tulu, and English. Hilarious takes on Kudla traffic, engineering college life, fish market bargaining, and coastal NRI families.",
+    "image_url": "/static/images/events/evt-12.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=YMCA+Balmatta+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 15, 27 to Balmatta YMCA.",
+      "auto_cab": "2.5 km from Mangaluru Central (~\u20b950).",
+      "nearest_transit": "Mangaluru Central - 2.5 km"
+    },
+    "image": "/static/images/events/evt-12.jpg"
+  },
+  {
+    "id": "evt-13",
+    "title": "Sasihithlu Surf & Stand-Up Paddleboard Camp",
+    "category": "Outdoors",
+    "date": "2026-12-05",
+    "time": "6:30 AM - 11:30 AM",
+    "venue": "Sasihithlu Beach Surf Point",
+    "area": "Sasihithlu",
+    "entry_fee": "\u20b9750",
+    "landmark": "Near Nandini & Shambhavi River Confluence, Sasihithlu",
+    "description": "Catch world-class clean beach breaks at the home of the India Open of Surfing. Includes ISA-certified instructor training, surfboard rental, safety vest, and fresh tender coconut refreshments at the delta point.",
+    "image_url": "/static/images/events/evt-13.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Sasihithlu+Beach+Mangaluru",
+    "how_to_reach": {
+      "bus": "Express Bus towards Mukka / Haleyangadi from State Bank; local auto to Sasihithlu beach point.",
+      "auto_cab": "25 km north of city center via NH 66 (~\u20b9450-500).",
+      "nearest_transit": "Surathkal Railway Station - 9 km | State Bank - 25 km"
+    },
+    "image": "/static/images/events/evt-13.jpg"
+  },
+  {
+    "id": "evt-14",
+    "title": "Panambur Beach Sunset Kite Festival & Sand Volleyball",
+    "category": "Outdoors",
+    "date": "2026-12-12",
+    "time": "3:30 PM - 7:30 PM",
+    "venue": "Panambur Beach Promenade",
+    "area": "Panambur",
+    "entry_fee": "Free",
+    "landmark": "Near New Mangalore Port Trust (NMPT), Panambur",
+    "description": "Witness the coastal sky fill with giant colorful artistic kites, stunt kites, and illuminated night flyers. Enjoy beach volleyball, camel rides, jetskiing, and fresh coastal snacks on Mangaluru's safest lifeguard-patrolled beach.",
+    "image_url": "/static/images/events/evt-14.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Panambur+Beach+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 2, 2A, 2B from State Bank directly to Panambur Beach entrance (approx 20 mins).",
+      "auto_cab": "10 km north along NH 66 (~\u20b9180-200).",
+      "nearest_transit": "Surathkal Station - 8 km | Mangaluru Central - 11 km"
+    },
+    "image": "/static/images/events/evt-14.jpg"
+  },
+  {
+    "id": "evt-15",
+    "title": "Tannirbhavi Beach Sunset Kayak & Mangrove Trail",
+    "category": "Outdoors",
+    "date": "2026-11-30",
+    "time": "4:30 PM - 6:45 PM",
+    "venue": "Tannirbhavi Beach & Gurupura Riverfront",
+    "area": "Tannirbhavi",
+    "entry_fee": "\u20b9450",
+    "landmark": "Near Tannirbhavi Tree Park & Gurupura River Ferry Point",
+    "description": "Guided sunset kayaking tour gliding past peaceful mangrove clusters along Gurupura river, finishing on the golden sands of Tannirbhavi beach as the sun sinks into the Arabian Sea. Suitable for beginners with lifejackets provided.",
+    "image_url": "/static/images/events/evt-15.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Tannirbhavi+Beach+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 16 to Sultan Battery, then 2-min scenic ferry across Gurupura river to Tannirbhavi.",
+      "auto_cab": "10 km by road via Kulur bridge (~\u20b9180).",
+      "nearest_transit": "Mangaluru Central - 9 km | Sultan Battery Ferry - 300 m"
+    },
+    "image": "/static/images/events/evt-15.jpg"
+  },
+  {
+    "id": "evt-16",
+    "title": "Car Street Traditional Ghee Roast & Coastal Snacks Walk",
+    "category": "Food",
+    "date": "2026-11-30",
+    "time": "4:00 PM - 8:30 PM",
+    "venue": "Car Street Temple Square & Market",
+    "area": "Car Street",
+    "entry_fee": "Free",
+    "landmark": "Sri Venkataramana Temple Car Street & Flower Market",
+    "description": "A curated culinary walking trail through Mangaluru's historic flower market. Taste freshly made Goli Baje, Biscuit Rotti, jackfruit appas, tender coconut sheera, and legendary Brahmin tiffin specialities.",
+    "image_url": "/static/images/events/evt-16.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Car+Street+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any bus to State Bank; 5-min walk towards Car Street.",
+      "auto_cab": "1.5 km from Mangaluru Central Railway Station (~\u20b940).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 1.5 km"
+    },
+    "image": "/static/images/events/evt-16.jpg"
+  },
+  {
+    "id": "evt-17",
+    "title": "Kudla Seafood & Anjal Tawa Fry Food Carnival",
+    "category": "Food",
+    "date": "2026-12-04",
+    "time": "12:00 PM - 10:30 PM",
+    "venue": "Kadri Hills Food Pavilion",
+    "area": "Kadri",
+    "entry_fee": "Free",
+    "landmark": "Near Kadri Park Entrance & Zoo Road",
+    "description": "A grand festival celebrating the authentic flavors of coastal Tulunadu. Feast on sizzling Anjal (King Fish) Tawa Fry, Silver Fish rava fry, Prawn Ghee Roast, Marwai Pundi (Clams in rice dumplings), and hot Neer Dosa prepared by traditional coastal chefs.",
+    "image_url": "/static/images/events/evt-17.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Kadri+Park+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 4, 4A, 4C to Kadri Park gate.",
+      "auto_cab": "4 km from Central Station (~\u20b970).",
+      "nearest_transit": "KSRTC Bejai - 1.5 km | Mangaluru Central - 4 km"
+    },
+    "image": "/static/images/events/evt-17.jpg"
+  },
+  {
+    "id": "evt-18",
+    "title": "Sultan Battery Historic Watchtower & River Sunset Cruise",
+    "category": "Outdoors",
+    "date": "2026-11-30",
+    "time": "5:00 PM - 7:00 PM",
+    "venue": "Sultan Battery Jetty & Riverfront",
+    "area": "Boloor",
+    "entry_fee": "\u20b9150",
+    "landmark": "Near Tipu Sultan Watchtower & Gurupura Estuary",
+    "description": "Climb Tipu Sultan's 1784 black stone military watchtower overlooking the Gurupura river mouth, followed by a tranquil evening sunset motorboat cruise to the Arabian Sea sand spit.",
+    "image_url": "/static/images/events/evt-18.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Sultan+Battery+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 16 from State Bank to Sultan Battery terminus (approx 15 mins).",
+      "auto_cab": "5 km from Mangaluru Central Station (~\u20b980).",
+      "nearest_transit": "Mangaluru Central - 5 km"
+    },
+    "image": "/static/images/events/evt-18.jpg"
+  },
+  {
+    "id": "evt-19",
+    "title": "CANRUN 2026: Mangaluru Coastal Marathon & Fitness Challenge",
+    "category": "Sports & Marathons",
+    "date": "2026-12-06",
+    "time": "5:00 AM - 9:30 AM",
+    "venue": "Canara High School Grounds (Urwa)",
+    "area": "Urwa / Lalbagh",
+    "entry_fee": "\u20b9300 - \u20b9500",
+    "landmark": "Nehru Avenue Road, Near Lalbagh Circle & Canara College",
+    "description": "Annual flagship city road marathon organized by Canara Educational Institutions featuring 3K Fun Run, 5K Timed Run, and 10K Endurance Challenge looping through Urwa, Lalbagh, and Ladyhill. Inclusions: timing bib, dry-fit event T-shirt, finisher medal, on-route hydration, and post-run coastal breakfast.",
+    "image_url": "/static/images/events/evt-19.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Canara+High+School+Urwa+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 1, 1A, 2, or 7 from State Bank to Lalbagh / Urwa Market (approx 8 mins).",
+      "auto_cab": "3 km from Mangaluru Central Railway Station via PVS / Lalbagh (~\u20b950-60).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 3 km | KSRTC Bejai - 2 km"
+    },
+    "image": "/static/images/events/evt-19.jpg"
+  },
+  {
+    "id": "evt-20",
+    "title": "Lucky Ali Live in Mangalore: 'Soundtrack of a Generation'",
+    "category": "Music & Concerts",
+    "date": "2026-12-13",
+    "time": "6:30 PM - 10:30 PM",
+    "venue": "Adyar Garden Open Air Lawns",
+    "area": "Adyar",
+    "entry_fee": "\u20b9999 - \u20b92499",
+    "landmark": "NH 75, Near Sahyadri College, Adyar",
+    "description": "India's legendary indie-pop icon Lucky Ali performs live with his full band under the starlit sky at Adyar Garden. Sing along to timeless masterpieces 'O Sanam', 'Safarnama', 'Hairat', 'Na Tum Jano Na Hum', and 'Gori Teri Aankhein'.",
+    "image_url": "/static/images/events/evt-20.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Adyar+Garden+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any express bus towards BC Road / Puttur from State Bank or Pumpwell; alight at Adyar Garden.",
+      "auto_cab": "8 km from Pumpwell Circle along NH 75 (~\u20b9150-180).",
+      "nearest_transit": "Mangaluru Junction (MAJN) - 6.5 km | Mangaluru Central - 10 km"
+    },
+    "image": "/static/images/events/evt-20.jpg"
+  },
+  {
+    "id": "evt-21",
+    "title": "MangaloreFOSS 2.0: Coastal Open Source & Linux Conclave",
+    "category": "Tech & Hackathons",
+    "date": "2026-12-05",
+    "time": "9:00 AM - 5:30 PM",
+    "venue": "Sahyadri College of Engineering & Management",
+    "area": "Adyar",
+    "entry_fee": "Free",
+    "landmark": "Seminar Hall Complex, Sahyadri Campus, Adyar",
+    "description": "Coastal Karnataka's largest open source conference gathering developers, maintainers, FOSS contributors, and students. Sessions on Linux kernel development, Rust, decentralized networks, Kubernetes, open hardware, and panel discussions with global core maintainers.",
+    "image_url": "/static/images/events/evt-21.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Sahyadri+College+of+Engineering+Mangaluru",
+    "how_to_reach": {
+      "bus": "Buses towards BC Road / Puttur from State Bank / Pumpwell; drop at Sahyadri College gate.",
+      "auto_cab": "9 km from Pumpwell along NH 75 (~\u20b9150-180).",
+      "nearest_transit": "Mangaluru Junction (MAJN) - 7 km | KSRTC Bejai - 11 km"
+    },
+    "image": "/static/images/events/evt-21.jpg"
+  },
+  {
+    "id": "evt-22",
+    "title": "St. Aloysius Chapel Fresco & Maritime Heritage Tour",
+    "category": "Cultural",
+    "date": "2026-12-03",
+    "time": "9:30 AM - 4:30 PM",
+    "venue": "St. Aloysius College Chapel",
+    "area": "Light House Hill",
+    "entry_fee": "Free",
+    "landmark": "St. Aloysius College Campus, Light House Hill",
+    "description": "Guided heritage exploration of the 1884 St. Aloysius Chapel, renowned as the 'Sistine Chapel of the East'. Admire magnificent hand-painted ceiling frescoes and wall oil canvases created by Italian Jesuit painter Brother Antonio Moscheni.",
+    "image_url": "/static/images/events/evt-22.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=St+Aloysius+Chapel+Mangaluru",
+    "how_to_reach": {
+      "bus": "City buses to Hampankatta or Jyothi Circle; 3-min walk up Light House Hill Road.",
+      "auto_cab": "1.5 km from Mangaluru Central Station (~\u20b940).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 1.5 km"
+    },
+    "image": "/static/images/events/evt-22.jpg"
+  },
+  {
+    "id": "evt-23",
+    "title": "Mangaladevi Temple Annual Karthika Jathre & Chariot Fest",
+    "category": "Cultural",
+    "date": "2026-12-08",
+    "time": "6:00 PM - 10:30 PM",
+    "venue": "Sri Mangaladevi Temple Premises",
+    "area": "Bolar / Mangaladevi",
+    "entry_fee": "Free",
+    "landmark": "Mangaladevi Road, Bolar",
+    "description": "Annual temple chariot festival at the historic 9th-century shrine dedicated to Goddess Mangaladevi, from whom the city of Mangaluru derives its name. Thousands assemble for the grand illuminated wooden car procession, temple music, and festive sweet stalls.",
+    "image_url": "/static/images/events/evt-23.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Mangaladevi+Temple+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 27, 27A from State Bank directly to Mangaladevi temple entrance (approx 8 mins).",
+      "auto_cab": "3 km from Mangaluru Central Railway Station (~\u20b950-60).",
+      "nearest_transit": "Mangaluru Central (MAQ) - 3 km"
+    },
+    "image": "/static/images/events/evt-23.jpg"
+  },
+  {
+    "id": "evt-24",
+    "title": "Alva's Virasat 2026: National Classical Arts Festival",
+    "category": "Cultural",
+    "date": "2026-12-18",
+    "time": "5:30 PM - 10:30 PM",
+    "venue": "Vidyagiri Grounds",
+    "area": "Moodabidri",
+    "entry_fee": "Free",
+    "landmark": "Alva's Education Foundation, Vidyagiri, Moodabidri",
+    "description": "India's premier 3-day open-air classical music and folk dance festival drawing over 35,000 spectators daily. Witness legendary vocalists, sitar maestros, Kathak and Bharatanatyam exponents, and international cultural delegates on a grand palace-themed stage.",
+    "image_url": "/static/images/events/evt-24.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Alvas+Vidyagiri+Moodabidri",
+    "how_to_reach": {
+      "bus": "Frequent express KSRTC and private buses from KSRTC Bejai to Moodabidri bus stand (approx 45 mins).",
+      "auto_cab": "34 km north-east of Mangaluru via Gurupura & Kaikamba (~\u20b9600-700).",
+      "nearest_transit": "Mangaluru Central - 35 km | Mangaluru International Airport (IXE) - 22 km"
+    },
+    "image": "/static/images/events/evt-24.jpg"
+  },
+  {
+    "id": "evt-25",
+    "title": "Surathkal Lighthouse & Beach Sunset Acoustic Circle",
+    "category": "Music",
+    "date": "2026-12-05",
+    "time": "5:00 PM - 7:30 PM",
+    "venue": "Surathkal Beach Rocky Promontory",
+    "area": "Surathkal",
+    "entry_fee": "Free",
+    "landmark": "Below Surathkal Lighthouse, Near Sadashiva Temple Rocks",
+    "description": "Casual Saturday community drum circle, flute melodies, and acoustic sing-along sitting on the natural black rocks beside Surathkal Lighthouse as the ocean waves crash beneath. Open for anyone to bring instruments or simply listen.",
+    "image_url": "/static/images/events/evt-25.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Surathkal+Lighthouse",
+    "how_to_reach": {
+      "bus": "City Bus 2, 2A to Surathkal; 10-min walk to the beach and lighthouse.",
+      "auto_cab": "17 km along NH 66 from Mangaluru Central (~\u20b9280-320).",
+      "nearest_transit": "Surathkal Railway Station - 3.5 km"
+    },
+    "image": "/static/images/events/evt-25.jpg"
+  },
+  {
+    "id": "evt-26",
+    "title": "Someshwara Beach Sunset & Rudra Shila Rock Exploration",
+    "category": "Outdoors",
+    "date": "2026-12-06",
+    "time": "4:30 PM - 7:00 PM",
+    "venue": "Someshwara Beach & Temple Rocks",
+    "area": "Ullal",
+    "entry_fee": "Free",
+    "landmark": "Near Someshwara Sri Somanatha Temple, Ullal",
+    "description": "Explore the majestic Rudra Shila rock formations rising like giant monoliths from the golden sand. Breathtaking sea views, historic seaside Shiva temple with calming spiritual ambiance, and fresh coastal coconut stalls.",
+    "image_url": "/static/images/events/evt-26.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Someshwara+Beach+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 42, 44 from State Bank directly to Someshwara Temple (approx 25 mins).",
+      "auto_cab": "13 km south of city center via Ullal (~\u20b9220-250).",
+      "nearest_transit": "Ullal Railway Station - 3 km | Mangaluru Central - 13 km"
+    },
+    "image": "/static/images/events/evt-26.jpg"
+  },
+  {
+    "id": "evt-27",
+    "title": "Kudla Street Food & Ideal Gadbad Ice Cream Trail",
+    "category": "Food",
+    "date": "2026-12-01",
+    "time": "5:30 PM - 9:30 PM",
+    "venue": "Hampankatta & KS Rao Road Promenade",
+    "area": "Hampankatta",
+    "entry_fee": "Free",
+    "landmark": "Ideal Ice Cream Parlour, KS Rao Road & Market Square",
+    "description": "Indulge in Mangaluru's world-famous desserts: the original multi-layered 'Gadbad', Dilkhush, Tiramisu, and Chocoholic sundaes at Ideal's legendary flagship parlour, accompanied by hot Mangalorean spicy street food.",
+    "image_url": "/static/images/events/evt-27.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Ideal+Ice+Cream+KS+Rao+Road+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any bus to Hampankatta / State Bank; 3-min walk down KS Rao Road.",
+      "auto_cab": "1 km from Mangaluru Central Railway Station (~\u20b935).",
+      "nearest_transit": "Mangaluru Central - 1 km"
+    },
+    "image": "/static/images/events/evt-27.jpg"
+  },
+  {
+    "id": "evt-28",
+    "title": "Sahyadri 'Sinchana' National Techno-Cultural Fest",
+    "category": "College Fest",
+    "date": "2026-12-08",
+    "time": "9:30 AM - 9:00 PM",
+    "venue": "Sahyadri Campus Amphitheatre",
+    "area": "Adyar",
+    "entry_fee": "Free",
+    "landmark": "Sahyadri Campus, Adyar, Mangaluru",
+    "description": "Vibrant collegiate carnival bringing together engineering, management, and arts students. Events include RoboWars, Autonomous Line Follower, Battle of the Bands, Street Play, and Western Dance Showdown.",
+    "image_url": "/static/images/events/evt-28.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Sahyadri+College+of+Engineering+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any bus towards BC Road from State Bank / Pumpwell; drop at Sahyadri College gate.",
+      "auto_cab": "9 km from Pumpwell along NH 75 (~\u20b9150-180).",
+      "nearest_transit": "Mangaluru Junction - 7 km"
+    },
+    "image": "/static/images/events/evt-28.jpg"
+  },
+  {
+    "id": "evt-29",
+    "title": "Panambur Coastal Beach Volleyball & Sand Kabaddi",
+    "category": "Outdoors",
+    "date": "2026-12-19",
+    "time": "7:00 AM - 6:00 PM",
+    "venue": "Panambur Beach Sports Arena",
+    "area": "Panambur",
+    "entry_fee": "Free",
+    "landmark": "Panambur Beach Sports Arena, Near Lifeguard Watchtower",
+    "description": "High-adrenaline coastal sports tournament where district clubs battle in Sand Kabaddi and 2v2 Beach Volleyball under the ocean breeze. Open gallery with loud local commentary and DJ music.",
+    "image_url": "/static/images/events/evt-29.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Panambur+Beach+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 2, 2A to Panambur Beach.",
+      "auto_cab": "10 km north along NH 66 (~\u20b9180-200).",
+      "nearest_transit": "Mangaluru Central - 11 km"
+    },
+    "image": "/static/images/events/evt-29.jpg"
+  },
+  {
+    "id": "evt-30",
+    "title": "St. Aloysius 'Astitva' National Cultural Extravaganza",
+    "category": "College Fest",
+    "date": "2026-12-11",
+    "time": "9:00 AM - 7:30 PM",
+    "venue": "St. Aloysius College Centenary Grounds",
+    "area": "Light House Hill",
+    "entry_fee": "Free",
+    "landmark": "Centenary Grounds, St. Aloysius College, Light House Hill",
+    "description": "National youth festival hosting over 60 college teams across South India. Features Western Group Singing, Street Play, Theatrical Skits, Eastern Classical Dance, and Battle of DJs.",
+    "image_url": "/static/images/events/evt-30.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=St+Aloysius+College+Mangaluru",
+    "how_to_reach": {
+      "bus": "City buses to Hampankatta / Jyothi Circle.",
+      "auto_cab": "1.5 km from Mangaluru Central (~\u20b940).",
+      "nearest_transit": "Mangaluru Central - 1.5 km"
+    },
+    "image": "/static/images/events/evt-30.jpg"
+  },
+  {
+    "id": "evt-31",
+    "title": "Polali Sri Rajarajeshwari Temple Annual Chendu Festival",
+    "category": "Cultural",
+    "date": "2026-12-21",
+    "time": "3:30 PM - 7:30 PM",
+    "venue": "Polali Temple Field",
+    "area": "Polali",
+    "entry_fee": "Free",
+    "landmark": "Polali Temple Football Ground, Phalguni River Bank",
+    "description": "Centuries-old folk football ritual (Polali Chendu) where two opposing village factions compete with a sacred leather ball kicked across paddy fields in celebration of Goddess Rajarajeshwari. An electrifying display of communal strength and folk spirit.",
+    "image_url": "/static/images/events/evt-31.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Polali+Rajarajeshwari+Temple",
+    "how_to_reach": {
+      "bus": "City Bus 22 from State Bank to Polali (approx 35 mins).",
+      "auto_cab": "19 km east along Phalguni river (~\u20b9300-350).",
+      "nearest_transit": "Mangaluru Central - 19 km | Airport (IXE) - 12 km"
+    },
+    "image": "/static/images/events/evt-31.jpg"
+  },
+  {
+    "id": "evt-32",
+    "title": "Kudla Coastal Craft Beverage & Tawa Seafood Fiesta",
+    "category": "Food",
+    "date": "2026-12-16",
+    "time": "6:00 PM - 11:00 PM",
+    "venue": "Balmatta Convention Open Lawn",
+    "area": "Balmatta",
+    "entry_fee": "Free",
+    "landmark": "Near Collector's Gate, Balmatta Road",
+    "description": "Evening open lawn festival showcasing craft beverages, live tawa seafood counters, tender coconut cocktails, and Mangalorean home-style mutton and chicken Sukka served with hot boiled rice cakes.",
+    "image_url": "/static/images/events/evt-32.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Balmatta+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 15, 27 to Balmatta Collector's Gate.",
+      "auto_cab": "2.5 km from Mangaluru Central (~\u20b950).",
+      "nearest_transit": "Mangaluru Central - 2.5 km"
+    },
+    "image": "/static/images/events/evt-32.jpg"
+  },
+  {
+    "id": "evt-33",
+    "title": "Kotekar Beeri Sri Kallurti-Kalkuda Daiva Kola & Nemotsava",
+    "category": "Cultural",
+    "date": "2026-12-23",
+    "time": "8:30 PM - 4:00 AM",
+    "venue": "Sri Kallurti Daivasthana Grounds",
+    "area": "Kotekar",
+    "entry_fee": "Free",
+    "landmark": "Beeri Junction, Kotekar, Off NH 66",
+    "description": "Sacred annual spirit invocation honoring the sibling deities Kallurti and Kalkuda. Traditional brass lamps, areca nut flower decorations, dynamic oracle trances, and midnight community feast.",
+    "image_url": "/static/images/events/evt-33.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Kotekar+Beeri+Mangaluru",
+    "how_to_reach": {
+      "bus": "Bus 42, 44 towards Talapady from State Bank; alight at Beeri Junction (approx 25 mins).",
+      "auto_cab": "14 km south along NH 66 (~\u20b9240-280).",
+      "nearest_transit": "Thokkottu - 5 km | Mangaluru Central - 14 km"
+    },
+    "image": "/static/images/events/evt-33.jpg"
+  },
+  {
+    "id": "evt-34",
+    "title": "Netravati Riverbank Night Angling & Eco Stargazing Camp",
+    "category": "Outdoors",
+    "date": "2026-12-20",
+    "time": "6:00 PM - 11:30 PM",
+    "venue": "Bantwal Riverside Green Belt",
+    "area": "Bantwal",
+    "entry_fee": "\u20b9550",
+    "landmark": "Near Bantwal Old Bridge & Netravati Promenade",
+    "description": "Night riverbank eco-camp featuring catch-and-release sport angling, riverbank barbecue, campfire acoustic music, and telescope stargazing away from city light pollution.",
+    "image_url": "/static/images/events/evt-34.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Bantwal+Netravati+River",
+    "how_to_reach": {
+      "bus": "Express Bus towards BC Road / Puttur from State Bank; alight at BC Road (approx 35 mins).",
+      "auto_cab": "24 km from Mangaluru Central (~\u20b9380-420).",
+      "nearest_transit": "Bantwal Station (BWT) - 3 km | BC Road Bus Stand - 2 km"
+    },
+    "image": "/static/images/events/evt-34.jpg"
+  },
+  {
+    "id": "evt-35",
+    "title": "Namma Run Mangalore 2026: City Marathon & Fitness Carnival",
+    "category": "Sports & Marathons",
+    "date": "2026-12-20",
+    "time": "5:30 AM - 10:00 AM",
+    "venue": "St. Aloysius Pre-University Grounds",
+    "area": "Light House Hill",
+    "entry_fee": "\u20b9350 - \u20b9600",
+    "landmark": "Near Jyothi Circle & St. Aloysius Chapel",
+    "description": "Scenic city road marathon starting from Light House Hill through Falnir, Mangaladevi, and State Bank. Distance categories: 21K Half Marathon, 10K Coastal Challenge, and 5K Family Walk. Medals, RFID timing chips, and breakfast included.",
+    "image_url": "/static/images/events/evt-35.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=St+Aloysius+PU+College+Mangaluru",
+    "how_to_reach": {
+      "bus": "All buses to Jyothi Circle or Hampankatta.",
+      "auto_cab": "1.5 km from Mangaluru Central Station (~\u20b940).",
+      "nearest_transit": "Mangaluru Central - 1.5 km"
+    },
+    "image": "/static/images/events/evt-35.jpg"
+  },
+  {
+    "id": "evt-36",
+    "title": "NITK Karavali Beach Sunset Marathon & Coastal Run",
+    "category": "Sports & Marathons",
+    "date": "2026-12-13",
+    "time": "4:00 PM - 7:30 PM",
+    "venue": "NITK Beach & Lighthouse Promenade",
+    "area": "Surathkal",
+    "entry_fee": "\u20b9400",
+    "landmark": "NITK Beach, Behind Main Building, Surathkal",
+    "description": "Sunset coastal run along the hard-packed golden sand and lighthouse promenade of NITK Beach. Categories: 10K Timed Run and 5K Sunset Fitness Jog with hydration stations, DJ beats, and finisher medals.",
+    "image_url": "/static/images/events/evt-36.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=NITK+Beach+Surathkal",
+    "how_to_reach": {
+      "bus": "City Bus 2, 2A to Surathkal; 10-min walk through NITK campus.",
+      "auto_cab": "18 km north along NH 66 (~\u20b9300).",
+      "nearest_transit": "Surathkal Railway Station - 3 km"
+    },
+    "image": "/static/images/events/evt-36.jpg"
+  },
+  {
+    "id": "evt-37",
+    "title": "Hanan in Woods: Live Indie-Fusion Concert",
+    "category": "Music & Concerts",
+    "date": "2026-12-12",
+    "time": "7:00 PM - 10:30 PM",
+    "venue": "Soorya Woods Amphitheatre",
+    "area": "Padil",
+    "entry_fee": "\u20b9499 - \u20b91199",
+    "landmark": "Soorya Woods, Alape, Near Padil Junction",
+    "description": "Intimate open-air acoustic and indie fusion concert set within the lush natural tree amphitheatre of Soorya Woods. Live instruments, gentle string melodies, and fairy-lit dining booths.",
+    "image_url": "/static/images/events/evt-37.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Soorya+Woods+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 6, 9 to Padil junction; 5-min walk towards Alape.",
+      "auto_cab": "5 km from Mangaluru Central Station (~\u20b980-100).",
+      "nearest_transit": "Mangaluru Junction (MAJN) - 1.5 km | Mangaluru Central - 5 km"
+    },
+    "image": "/static/images/events/evt-37.jpg"
+  },
+  {
+    "id": "evt-38",
+    "title": "EUPHORIA 2027: Grand Coastal New Year Eve Celebration",
+    "category": "Music & Concerts",
+    "date": "2026-12-31",
+    "time": "8:00 PM - 1:00 AM",
+    "venue": "Father Muller Convention Centre",
+    "area": "Kankanady",
+    "entry_fee": "\u20b91499 - \u20b92999",
+    "landmark": "Father Muller Road, Kankanady, Mangaluru",
+    "description": "Mangaluru's premier New Year's Eve celebration featuring top DJs, laser light choreography, international dance acts, unlimited coastal multi-cuisine buffet, and midnight countdown confetti shower.",
+    "image_url": "/static/images/events/evt-38.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Father+Muller+Convention+Centre+Mangaluru",
+    "how_to_reach": {
+      "bus": "All city buses passing through Kankanady Circle / Pumpwell (Bus 15, 27, 42).",
+      "auto_cab": "2.5 km from Mangaluru Central Railway Station (~\u20b950-60).",
+      "nearest_transit": "Mangaluru Central - 2.5 km | Mangaluru Junction - 3 km"
+    },
+    "image": "/static/images/events/evt-38.jpg"
+  },
+  {
+    "id": "evt-39",
+    "title": "Car Street Sri Venkataramana Temple Karthika Rathotsava",
+    "category": "Cultural",
+    "date": "2026-12-02",
+    "time": "6:30 PM - 11:00 PM",
+    "venue": "Sri Venkataramana Temple",
+    "area": "Car Street",
+    "entry_fee": "Free",
+    "landmark": "Car Street, Near Lower Car Street Market",
+    "description": "The sacred annual Chariot festival (Rathotsava) of Sri Venkataramana Temple. Thousands of devotees pull the towering wooden Brahma Ratha down Car Street amidst chanting, conch shells, and spectacular temple fireworks.",
+    "image_url": "/static/images/events/evt-39.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Car+Street+Temple+Mangaluru",
+    "how_to_reach": {
+      "bus": "Any bus to State Bank; 5-min walk to Car Street.",
+      "auto_cab": "1.5 km from Mangaluru Central (~\u20b940).",
+      "nearest_transit": "Mangaluru Central - 1.5 km"
+    },
+    "image": "/static/images/events/evt-39.jpg"
+  },
+  {
+    "id": "evt-40",
+    "title": "Bappanadu Sri Durgaparameshwari Temple Annual Festival",
+    "category": "Cultural",
+    "date": "2026-12-10",
+    "time": "6:00 PM - 11:30 PM",
+    "venue": "Bappanadu Kshetra Temple Grounds",
+    "area": "Mulki",
+    "entry_fee": "Free",
+    "landmark": "NH 66, Mulki, Near Shambhavi River",
+    "description": "Centuries-old historic shrine celebrated as the ultimate symbol of communal harmony in Tulunadu. Thousands gather for the grand annual temple fair, beating of giant Bappanadu drums (Bappana Chande), and flower offerings by all communities.",
+    "image_url": "/static/images/events/evt-40.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Bappanadu+Temple+Mulki",
+    "how_to_reach": {
+      "bus": "Express Bus towards Udupi from State Bank; alight at Mulki Bappanadu gate (approx 40 mins).",
+      "auto_cab": "28 km north along NH 66 (~\u20b9450-500).",
+      "nearest_transit": "Mulki Railway Station - 2 km | Mangaluru Central - 29 km"
+    },
+    "image": "/static/images/events/evt-40.jpg"
+  },
+  {
+    "id": "evt-41",
+    "title": "Ullal Dargah Uroos & Coastal Harmony Gathering",
+    "category": "Cultural",
+    "date": "2026-12-14",
+    "time": "5:00 PM - 10:30 PM",
+    "venue": "Sayyid Madani Dargah Complex",
+    "area": "Ullal",
+    "entry_fee": "Free",
+    "landmark": "Ullal Beach Road, Sayyid Madani Nagar",
+    "description": "Historic seaside Sufi shrine gathering pilgrims across Karnataka and Kerala for the holy Uroos. Sacred recitation, community meals (Niyaz), and spiritual fellowship celebrating five centuries of coastal harmony.",
+    "image_url": "/static/images/events/evt-41.jpg",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=Ullal+Dargah+Mangaluru",
+    "how_to_reach": {
+      "bus": "City Bus 42, 44 from State Bank to Ullal Dargah gate (approx 20 mins).",
+      "auto_cab": "11 km south from Mangaluru Central Station (~\u20b9180-200).",
+      "nearest_transit": "Ullal Railway Station - 2.5 km | Mangaluru Central - 11 km"
+    },
+    "image": "/static/images/events/evt-41.jpg"
+  }
+]
